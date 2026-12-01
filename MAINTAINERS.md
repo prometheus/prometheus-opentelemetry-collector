@@ -1,2 +1,4 @@
-* Arthur Silva Sens (arthursens2005@gmail.com / @ArthurSens)
-* Kyle Eckhart (kgeckhart@users.noreply.github.com / @kgeckhart)
+<!-- Generated from https://github.com/prometheus/org-infra/blob/main/team-members.yaml; edit the catalog instead. -->
+
+* Arthur Silva Sens <arthursens2005@gmail.com> @arthursens
+* Kyle Eckhart <kyle.eckhart@grafana.com> @kgeckhart
