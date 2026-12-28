@@ -3,7 +3,7 @@ module github.com/prometheus/prometheus-opentelemetry-collector/receivers/mysqld
 go 1.26.0
 
 require (
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/mysqld_exporter v0.21.0
 	github.com/prometheus/opentelemetry-collector-bridge v0.2.0
