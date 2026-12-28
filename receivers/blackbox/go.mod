@@ -3,7 +3,7 @@ module github.com/prometheus/prometheus-opentelemetry-collector/receivers/blackb
 go 1.26.0
 
 require (
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/prometheus/blackbox_exporter v0.28.0
 	github.com/prometheus/client_golang v1.24.1
 	github.com/prometheus/client_model v0.6.3
